@@ -1,0 +1,4 @@
+# Python 3.11+. The agent, evaluator and tests need only the standard library plus Pillow for image verification.
+Pillow>=10.0
+# System tool (not pip): ffprobe from FFmpeg, used to read video duration/metadata (macOS: `brew install ffmpeg`).
+# Optional: set ANTHROPIC_API_KEY to enable the LLM investigator (--use-llm); no SDK is required.
